@@ -5,19 +5,19 @@ import CountUp from "react-countup"
 const stats = [
     {
         num: 5,
-        text: "Év tapasztalat"
+        text: "Év oktatási és szakmai tapasztalat"
     },
     {
         num: 17,
-        text: "Elkészített projekt"
+        text: "Lezárt szakmai projekt"
     },
     {
         num: 300,
-        text: "Oktatott diák"
+        text: "Oktatott hallgató és diák"
     },
     {
         num: 999,
-        text: "Megtartott óra"
+        text: "Megtartott tanóra"
     }
 ]
 

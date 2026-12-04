@@ -1,18 +1,32 @@
 "use client"
 
-import { FaHtml5, FaCss3, FaJs, FaReact, FaFigma, FaNodeJs, FaAngular, FaPython } from "react-icons/fa"
-import { TbBrandCSharp, TbBrandCpp } from "react-icons/tb";
-
 import {
-    SiTailwindcss, SiNextdotjs
-} from "react-icons/si"
+    FaCode, FaNetworkWired, FaShieldAlt, FaChartBar, FaGlobe, FaDraftingCompass,
+    FaChalkboardTeacher, FaBookOpen, FaUsers, FaBalanceScale, FaHandshake, FaLightbulb,
+} from "react-icons/fa"
 
 
 //publikációk, konferenciák
 const pubkonf = {
     title: "Publikációk, konferenciák",
-    description: "Megjelent tanulmányok, konferencia-előadások és kutatási kiadványok.",
+    description: "Megjelent tanulmányaim, konferencia-előadásaim és kutatási kiadványaim jegyzéke.",
     items: [
+        {
+            title: "Döntéshozatal és hatalmi dinamikák – multidiszciplináris megközelítésben",
+            subtitle: "18. évf. 2. sz., 169–182. o. · Társszerző: Németh Richárd",
+            type: "Folyóiratcikk",
+            venue: "Jog – Állam – Politika: Jog- és politikatudományi folyóirat",
+            year: "2026",
+            link: "https://doi.org/10.58528/JAP.2026.18-2.169"
+        },
+        {
+            title: "XXII. OGIK Országos Gazdaságinformatikai Konferencia",
+            subtitle: "„Túl a hype-on – Mi működik valójában a digitális gazdaságban?”",
+            type: "Konferencia",
+            venue: "Milton Friedman Egyetem, Budapest",
+            year: "2026",
+            link: "https://uni-milton.hu/konferencia/ogik26/"
+        },
         {
             title: "Fenntarthatóság és játékosítás - Egyéni érdekek, közös célok ",
             subtitle: "Absztraktkötet",
@@ -57,7 +71,7 @@ const about = {
 //Tanfolyamok, kuruzsok
 const tanfkur = {
     title: 'Tanfolyamok, kurzusok',
-    description: 'Általam elvégzett kurzusok illetve tanfolyamok, melyek tanusítványt adtak.',
+    description: 'Szakmai továbbképzések és tanúsítvánnyal záruló kurzusok, amelyek az oktatói és fejlesztői munkámat támogatják.',
     items: [
         {
             institution: "CISCO Networking Academy",
@@ -100,7 +114,7 @@ const tanfkur = {
 const experience = {
     icon: '/assets/resume/badge.svg',
     title: 'Szakmai tapasztalat',
-    description: "Szakmai tapasztalataim bemutatása, kiemelve a különböző pozíciókat és az iparágakat, ahol dolgoztam. Bővebb információ a részletesn önéletrajzomban.",
+    description: "Felsőoktatási, ipari és vállalkozói pályám főbb állomásai. A részletes szakmai életút a letölthető önéletrajzban olvasható.",
     items: [
         {
             company: "Széchenyi István Egyetem",
@@ -134,8 +148,8 @@ const experience = {
         },
         {
             company: "Freelancer",
-            position: "EV.",
-            duration: "2021 - Present"
+            position: "Egyéni vállalkozó",
+            duration: "2021 - "
         },
         {
             company: "McDonald’s Corp",
@@ -150,8 +164,18 @@ const experience = {
 const education = {
     icon: '/assets/resume/cap.svg',
     title: 'Végzettségek, tanulmányok',
-    description: "Szakmai és oktatási hátterem bemutátsa, programozás és a sport területén szerzett tapasztalataim. Bővebb információ a részletes önéletrajzomban.",
+    description: "Felsőfokú tanulmányaim, doktori képzésem, valamint szakmai és sportszakmai képesítéseim. A részletes adatok a letölthető önéletrajzban olvashatók.",
     items: [
+        {
+            institution: "Széchenyi István Egyetem – MMTDI",
+            degree: "Doktorandusz (PhD), informatikai tudományok",
+            duration: "2026 - "
+        },
+        {
+            institution: "Széchenyi István Egyetem",
+            degree: "Modern technológiák és kiberbiztonság joga MA",
+            duration: "2026 - "
+        },
         {
             institution: "Széchenyi István Egyetem",
             degree: "Gazdaságinformatikus MSc.",
@@ -194,74 +218,91 @@ const education = {
 
 const skills = {
     title: "Készségek",
-    description: "Általam leginkább ismert, és használatos programozási nyelvek.",
-    skilllist: [
+    description: "Az oktatói, kutatói és szakmai munkám során megszerzett és alkalmazott szakmai és személyes kompetenciák.",
+    groups: [
         {
-            icon: <FaHtml5 />,
-            name: "html 5",
-            desc: "A weboldalak felépítéséért felelős jelölőnyelv. Az ötödik verzió új lehetőségeket kínál a multimédiás tartalmak kezelésére, és nagy hangsúlyt fektet a reszponzív dizájnra és a mobilbarát oldalak kialakítására.",
+            title: "Szakmai készségek",
+            subtitle: "Hard skills",
+            items: [
+                {
+                    icon: <FaCode />,
+                    name: "Programozás és webfejlesztés",
+                    desc: "Alkalmazás- és webfejlesztés, valamint ezek oktatása kezdő és haladó szinten.",
+                    tags: ["Python", "C++", "C#", "JavaScript", "React", "Next.js", "Node.js", "Angular", "Tailwind CSS", "Git"],
+                },
+                {
+                    icon: <FaNetworkWired />,
+                    name: "Hálózatok és számítógépes rendszerek",
+                    desc: "Hálózattervezés és -üzemeltetés, hardverismeret, operációs rendszerek működése.",
+                    tags: ["Cisco CCNA 1–2", "IT Essentials", "Számítógép-architektúrák", "Operációs rendszerek"],
+                },
+                {
+                    icon: <FaShieldAlt />,
+                    name: "Kiberbiztonság",
+                    desc: "Informatikai biztonsági alapelvek, valamint a modern technológiák jogi és szabályozási háttere.",
+                    tags: ["CompTIA Security+", "Hálózatbiztonság", "Kiberbiztonsági szabályozás"],
+                },
+                {
+                    icon: <FaChartBar />,
+                    name: "Adatelemzés és üzleti informatika",
+                    desc: "Adatvezérelt döntéstámogatás és az informatikai fejlesztések gazdasági értékelése.",
+                    tags: ["Üzleti intelligencia", "Adatvizualizáció", "IT-beruházások megtérülése"],
+                },
+                {
+                    icon: <FaGlobe />,
+                    name: "Tartalomkezelés és digitális jelenlét",
+                    desc: "Tartalomkezelő rendszerek, keresőoptimalizálás és online megjelenés tervezése.",
+                    tags: ["WordPress", "SEO", "Digitális marketing", "Figma"],
+                },
+                {
+                    icon: <FaDraftingCompass />,
+                    name: "Műszaki tervezés (CAD-CAM)",
+                    desc: "Gyártmányrajzok, 3D modellek és CNC programok készítése.",
+                    tags: ["AutoCAD", "Inventor", "Edgecam"],
+                },
+            ],
         },
         {
-            icon: <FaCss3 />,
-            name: "css 3",
-            desc: "A weboldalak stílusának, megjelenésének formázására szolgál. A harmadik verzió újításai közé tartoznak a rugalmas elrendezések, animációk, és az átmenetek, melyek dinamikusabbá teszik a webes élményt.",
+            title: "Személyes készségek",
+            subtitle: "Soft skills",
+            items: [
+                {
+                    icon: <FaChalkboardTeacher />,
+                    name: "Oktatás és előadói készség",
+                    desc: "Egyetemi kurzusok vezetése magyar és angol nyelven, konferencia-előadások, közérthető ismeretátadás.",
+                },
+                {
+                    icon: <FaBookOpen />,
+                    name: "Kutatás és tudományos írás",
+                    desc: "Multidiszciplináris kutatómunka, tudományos publikációk és konferenciaanyagok készítése.",
+                },
+                {
+                    icon: <FaUsers />,
+                    name: "Vezetés és csapatmunka",
+                    desc: "Csapatok felkészítése és motiválása kézilabdaedzőként, együttműködés oktatói és fejlesztői csapatokban.",
+                },
+                {
+                    icon: <FaBalanceScale />,
+                    name: "Döntéshozatal nyomás alatt",
+                    desc: "Gyors, megalapozott és pártatlan döntések meghozatala – játékvezetői tapasztalattal.",
+                },
+                {
+                    icon: <FaHandshake />,
+                    name: "Kommunikáció és ügyfélkapcsolat",
+                    desc: "Üzletfejlesztési és ügyfélkapcsolati tapasztalat, igényfelmérés és szakmai tanácsadás.",
+                },
+                {
+                    icon: <FaLightbulb />,
+                    name: "Problémamegoldás és mentorálás",
+                    desc: "Hallgatók és felhasználók támogatása, módszeres hibakeresés és ismeretátadás demonstrátorként és támogató mérnökként.",
+                },
+            ],
         },
-        {
-            icon: <FaJs />,
-            name: "javascript",
-            desc: "Egy népszerű programozási nyelv, amelyet interaktív és dinamikus weboldalak készítéséhez használnak. Képes kezelni az eseményeket, kommunikálni a szerverrel, és frissíteni az oldalak tartalmát anélkül, hogy újratöltenék azokat.",
-        },
-        {
-            icon: <FaReact />,
-            name: "react.js",
-            desc: "Egy nyílt forráskódú JavaScript könyvtár, amelyet főként felhasználói felületek (UI) készítéséhez használnak. A komponensalapú struktúra lehetővé teszi a kód újrafelhasználását és a hatékony alkalmazásfejlesztést.",
-        },
-        {
-            icon: <SiNextdotjs />,
-            name: "next.js",
-            desc: "Egy React alapú keretrendszer, amely egyszerűsíti a szerveroldali renderelést és a statikus weboldalak készítését. Különösen népszerű az optimalizált teljesítmény és a SEO-barát felépítése miatt.",
-        },
-        {
-            icon: <SiTailwindcss />,
-            name: "tailwind.css",
-            desc: "Egy utilitarista CSS keretrendszer, amely gyors, moduláris stílusok létrehozását teszi lehetővé. Az osztályok használatával minimális CSS kódolás szükséges, és könnyen testre szabható megjelenéseket biztosít.",
-        },
-        {
-            icon: <FaNodeJs />,
-            name: "node.js",
-            desc: "Egy szerveroldali JavaScript környezet, amely lehetővé teszi a nagy teljesítményű, skálázható webes alkalmazások építését. Különösen hatékony I/O-intenzív alkalmazásoknál.",
-        },
-        {
-            icon: <FaFigma />,
-            name: "figma",
-            desc: "Egy online tervezőeszköz, amely lehetővé teszi a kollaboratív webes és mobilos felhasználói felületek tervezését. Különösen népszerű a csapatmunka és a prototípus-készítés miatt.",
-        },
-        {
-            icon: <FaAngular />,
-            name: "angular",
-            desc: "Angular egy TypeScript-alapú keretrendszer, amely lehetővé teszi dinamikus és skálázható webes alkalmazások fejlesztését. Különösen népszerű csapatok körében az újrafelhasználható komponensek, a moduláris fejlesztés és a gyors prototípus-készítés miatt.",
-        },
-        {
-            icon: <FaPython />,
-            name: "python",
-            desc: "Python egy sokoldalú, könnyen tanulható programozási nyelv, amelyet széles körben használnak webfejlesztésre, adatelemzésre, gépi tanulásra és automatizálásra. Egyszerű szintaxisa és gazdag könyvtárai miatt népszerű mind kezdők, mind profi fejlesztők körében.",
-        },
-        {
-            icon: <TbBrandCpp />,
-            name: "C++",
-            desc: "C++ egy nagy teljesítményű, általános célú programozási nyelv, amelyet rendszerprogramozásra, játékmotorokra, grafikai alkalmazásokra és nagy igénybevételű szoftverek fejlesztésére használnak. Objektumorientált és alacsony szintű vezérlést biztosít, miközben hatékony és optimalizált kód írását teszi lehetővé.",
-        },
-        {
-            icon: <TbBrandCSharp />,
-            name: "C#",
-            desc: "C# egy objektumorientált programozási nyelv, amelyet a Microsoft fejlesztett ki, és elsősorban a .NET keretrendszerrel való használatra terveztek. Ideális asztali, webes és mobilalkalmazások fejlesztésére, valamint játékfejlesztésre a Unity motorral. Erőteljes és jól strukturált nyelv, amely támogatja a modern programozási paradigmákat.",
-        },
-    ]
+    ],
 }
 
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
 
 import { ScrollArea } from "@/components/ui/scroll-area"
 
@@ -345,30 +386,41 @@ const Resume = () => {
                                 <h3 className="text-4xl font-bold">{skills.title}</h3>
                                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">{skills.description}</p>
                             </div>
-                            <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6">
-                                {skills.skilllist.map((skill, index) => {
-                                    return (
-                                        <li key={index}>
-                                            <TooltipProvider delayDuration={100}>
-                                                <Tooltip>
-                                                    <TooltipTrigger className="relative w-full h-[100px] sm:h-[120px] lg:h-[130px] bg-[#232329] rounded-xl flex justify-center items-center group">
-                                                        <div className="flex flex-col items-center">
-                                                            <div className="text-5xl lg:text-6xl group-hover:text-accent transition-all duration-300">{skill.icon}</div>
-                                                            <p className="capitalize text-sm lg:text-base">{skill.name}</p>
+                            <ScrollArea className="h-[400px]">
+                                <div className="flex flex-col gap-10 pr-4">
+                                    {skills.groups.map((group) => (
+                                        <div key={group.title} className="flex flex-col gap-5">
+                                            <h4 className="text-2xl font-bold flex items-center justify-center xl:justify-start gap-3">
+                                                <span className="w-[6px] h-[24px] rounded bg-accent" />
+                                                {group.title}
+                                                <span className="text-white/40 text-sm font-normal italic">{group.subtitle}</span>
+                                            </h4>
+                                            <ul className="grid grid-cols-1 lg:grid-cols-2 gap-[30px]">
+                                                {group.items.map((skill) => (
+                                                    <li key={skill.name} className="group bg-[#232329] rounded-xl p-6 flex flex-col gap-3 border border-transparent hover:border-accent/50 transition-all duration-300">
+                                                        <div className="flex items-center gap-4">
+                                                            <div className="w-[48px] h-[48px] shrink-0 rounded-full bg-white/5 group-hover:bg-accent flex justify-center items-center transition-all duration-300">
+                                                                <span className="text-xl text-accent group-hover:text-primary transition-all duration-300">{skill.icon}</span>
+                                                            </div>
+                                                            <h5 className="text-lg font-semibold text-left">{skill.name}</h5>
                                                         </div>
-                                                    </TooltipTrigger>
-                                                    <TooltipContent
-                                                        className="absolute bottom-full mb-2 w-[600px] p-2 bg-primary text-accent rounded-md border-accent shadow-lg z-50"
-                                                        style={{ left: "50%", transform: "translateX(-50%)" }}
-                                                    >
-                                                        {skill.desc}
-                                                    </TooltipContent>
-                                                </Tooltip>
-                                            </TooltipProvider>
-                                        </li>
-                                    );
-                                })}
-                            </ul>
+                                                        <p className="text-white/60 text-sm text-left">{skill.desc}</p>
+                                                        {skill.tags && (
+                                                            <div className="flex flex-wrap gap-2">
+                                                                {skill.tags.map((tag) => (
+                                                                    <span key={tag} className="text-xs px-2 py-1 rounded bg-white/5 text-accent border border-accent/30">
+                                                                        {tag}
+                                                                    </span>
+                                                                ))}
+                                                            </div>
+                                                        )}
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    ))}
+                                </div>
+                            </ScrollArea>
                         </div>
                     </TabsContent>
 
@@ -380,23 +432,21 @@ const Resume = () => {
                     <TabsContent value="Magamról" className="w-full text-center xl:text-left">
                         <div className="flex flex-col gap-[30px]">
                             <h3 className="text-4xl font-bold">{about.title}</h3>
-                            <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0 text-justify">{about.description}</p>
-                            <div className="italic">
-                                <h3 className="text-2xl font-bold">Szia, üdvözöllek!</h3>
+                            <div>
                                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0 text-justify">
-                                    Márk vagyok, tanszéki mérnök a Széchenyi István Egyetemen. Az oktatás és az informatika világa már régóta meghatározó szerepet tölt be az életemben, ezért nagy öröm számomra, hogy több különböző tárgy oktatásában is részt vehetek.
+                                    Tanszéki mérnökként dolgozom a Széchenyi István Egyetem Informatika Tanszékén, ahol magyar és angol nyelvű kurzusok oktatásában veszek részt. Oktatási tevékenységem a számítógépes rendszerek, a programozás, a webes tartalomkezelés és az üzleti informatika területeit fedi le.
                                 </p>
                                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0 text-justify mt-4">
-                                    Tanulmányaimat Mérnökinformatikus BSc szakon végeztem, jelenleg pedig Gazdaságinformatikus MSc képzésben folytatom tanulmányaimat. Tudományos érdeklődésem és szakmai fejlődésem következő lépéseként jövőre kezdem meg PhD tanulmányaimat.
+                                    Mérnökinformatikus BSc oklevelemet a Széchenyi István Egyetemen szereztem. Jelenleg doktorandusz vagyok az informatikai tudományok területén az MMTDI-n, emellett Gazdaságinformatikus MSc és Modern technológiák és kiberbiztonság joga MA képzésben is folytatom tanulmányaimat.
                                 </p>
                                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0 text-justify mt-4">
-                                    Oktatói munkám során fontosnak tartom, hogy a hallgatók ne csak elméleti tudást szerezzenek, hanem gyakorlati, a való életben is hasznosítható készségeket is fejlesszenek. Az informatika gyorsan változó terület, ezért folyamatosan törekszem arra, hogy naprakész tudást adjak át.
+                                    Kutatási érdeklődésem középpontjában a mesterséges intelligencia, a játékosítás és a fenntarthatóság informatikai vonatkozásai, valamint a modern technológiák jogi és kiberbiztonsági kérdései állnak. Eredményeimet hazai konferenciákon és szakmai kiadványokban teszem közzé.
                                 </p>
                                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0 text-justify mt-4">
-                                    Szabadidőmben szívesen foglalkozom új technológiák megismerésével, kutatással és szakmai projektek fejlesztésével. Hiszek abban, hogy az élethosszig tartó tanulás és a kíváncsiság kulcsfontosságú a szakmai fejlődésben.
+                                    Oktatói munkámban arra törekszem, hogy az elméleti alapok mellett a hallgatók a szakmai gyakorlatban is alkalmazható, naprakész ismereteket és szemléletet sajátítsanak el. A tananyagot ezért folyamatosan igazítom a terület fejlődéséhez és az ipari elvárásokhoz.
                                 </p>
                                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0 text-justify mt-4">
-                                    Célom, hogy oktatóként és kutatóként is hozzájáruljak az informatika területének fejlődéséhez, valamint inspiráljam a jövő szakembereit az innovációra és a folyamatos fejlődésre.
+                                    Célom, hogy oktatóként és kutatóként egyaránt hozzájáruljak az informatika tudományterületének fejlődéséhez, és támogassam a hallgatókat abban, hogy felkészült, önálló gondolkodású szakemberekké váljanak.
                                 </p>
                             </div>
                         </div>

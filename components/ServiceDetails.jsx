@@ -5,15 +5,15 @@ const ServiceDetails = ({ serviceIndex }) => {
         case 0:
             return (
                 <div className="bg-primary border border-accent text-white p-6 mt-6 rounded-lg shadow-2xl">
-                    <h3 className="font-bold text-2xl">WEBFEJLESZTÉSI ÁRLISTA 2025</h3>
+                    <h3 className="font-bold text-2xl">Webfejlesztési díjszabás</h3>
 
                     <p className="mt-4">
-                        2026 januárjában végzek a Széchenyi István Egyetem Mérnökinformatika BSc szakán.
-                        Friss, naprakész tudással, fiatalos szemlélettel, mégis komoly szakmai hozzáállással vállalok webfejlesztési és IT projektekben munkát.
+                        Mérnökinformatikus végzettséggel, egyetemi oktatói és kutatói háttérrel vállalok webfejlesztési és informatikai projekteket.
+                        Munkám során a korszerű technológiák alkalmazását, a módszeres tervezést és az átlátható dokumentációt tartom szem előtt.
                     </p>
 
                     <p className="mt-4">
-                        Minden feladat egyedi, ezért óradíjas elszámolással dolgozom. Elsődleges célom a megbízható, átlátható és magas színvonalú szolgáltatás nyújtása.
+                        Mivel minden feladat egyedi, az elszámolás óradíj alapján történik. Célom a megbízható, átlátható és magas színvonalú szakmai munka.
                     </p>
 
                     <h4 className="font-semibold text-xl mt-6">Általános óradíj:</h4>
@@ -34,18 +34,18 @@ const ServiceDetails = ({ serviceIndex }) => {
 
 
                     <p className="mt-6">
-                        A projektidő becslését minden megrendelés előtt részletes egyeztetés alapján adom meg.
-                        Kisebb feladatok esetén a minimális elszámolási egység 30 perc.
+                        A várható ráfordítást minden megbízás előtt, részletes egyeztetés alapján becsülöm meg.
+                        Kisebb feladatok esetén a legkisebb elszámolási egység 30 perc.
                     </p>
 
                     <p className="font-semibold text-red-400 mt-6">Fontos tudnivalók:</p>
                     <p className="mt-2">
-                        A megrendelés végösszegének 30%-át előlegként kérem. A fizetés banki átutalással történik.
-                        Előzetes megállapodással részletfizetésre is van lehetőség.
+                        A megbízás végösszegének 30%-a előlegként fizetendő. A fizetés banki átutalással történik;
+                        előzetes megállapodás alapján részletfizetésre is lehetőség van.
                     </p>
 
                     <p className="mt-6">
-                        További információért vagy személyre szabott ajánlatért keress bizalommal az alábbi elérhetőségen: <strong>+36 30 419 9942</strong>.
+                        További információért vagy egyedi ajánlatért kérem, keressen az alábbi elérhetőségen: <strong>+36 30 419 9942</strong>.
                     </p>
                 </div>
 
@@ -54,7 +54,7 @@ const ServiceDetails = ({ serviceIndex }) => {
         case 1:
             return (
                 <div className="bg-primary border border-accent text-white p-6 mt-6 rounded-lg shadow-2xl">
-                    <h3 className="font-bold text-2xl">Jelenleg nem elérhető.</h3>
+                    <h3 className="font-bold text-2xl">A korrepetálás jelenleg szünetel.</h3>
 {/*                     <h3 className="font-bold text-2xl">Korrepetálási Díjak – 2025</h3>
                     <p className="mt-4">
                         Az alábbi díjak 45 perces tanórákra vonatkoznak. Lehetőség van online és személyes oktatásra is. Személyes oktatás Győrben és környékén érhető el, külön kiszállási díjjal.
@@ -119,11 +119,10 @@ const ServiceDetails = ({ serviceIndex }) => {
         case 2:
             return (
                 <div className="bg-primary border border-accent text-white p-6 mt-6 rounded-lg shadow-2xl">
-                    <h3 className="font-bold text-2xl">CAD-CAM Szolgáltatások Árlistája – 2025</h3>
+                    <h3 className="font-bold text-2xl">CAD-CAM szolgáltatások díjszabása</h3>
                     <p className="mt-4">
-                        Az alábbi árak irányadóak, az elkészítési idő és a feladat bonyolultsága alapján változhatnak.
-                        Lehetőség van online és személyes szolgáltatások igénybevételére.
-                        Személyes jelenlét Győrben és környékén elérhető, kiszállási díj mellett.
+                        Az alábbi díjak tájékoztató jellegűek; a végső ár a feladat összetettségétől és időigényétől függ.
+                        A szolgáltatások online és személyesen is igénybe vehetők; személyes jelenlétre Győrben és környékén, kiszállási díj ellenében van lehetőség.
                     </p>
 
                     <h4 className="font-semibold text-xl mt-6">Gyártmányrajz Készítés (AutoCAD, Inventor):</h4>
@@ -179,7 +178,7 @@ const ServiceDetails = ({ serviceIndex }) => {
                     </p>
 
                     <p className="mt-4">
-                        Ha három munkanapon belül nem kap visszajelzést az e-mailes megkeresésére, kérjük, hívjon a <strong>+36304199942</strong> telefonszámon.
+                        Amennyiben e-mailes megkeresésére három munkanapon belül nem kap választ, kérem, hívjon a <strong>+36 30 419 9942</strong> telefonszámon.
                     </p>
                 </div>
             );
@@ -187,10 +186,10 @@ const ServiceDetails = ({ serviceIndex }) => {
         case 3:
             return (
                 <div className="bg-primary border border-accent text-white p-6 mt-6 rounded-lg shadow-2xl">
-                    <h3 className="font-bold text-2xl">Személyi Edzés – 2025-től</h3>
+                    <h3 className="font-bold text-2xl">Személyi edzés</h3>
                     <p className="mt-4">
-                        Személyi edzéseim 2025 májusától elérhetők, Győrben és környékén.
-                        Szolgáltatásaimat elsősorban azoknak ajánlom, akik célzott erőnléti, állóképességi és teljesítményfokozó edzést keresnek.
+                        Személyi edzést Győrben és környékén vállalok, elsősorban azok számára, akik célzott erőnléti,
+                        állóképességi vagy teljesítményfokozó felkészítést keresnek, sporttudományos szemlélettel.
                     </p>
 
                     <h4 className="font-semibold text-xl mt-6">Szakmai háttér:</h4>
@@ -237,8 +236,8 @@ const ServiceDetails = ({ serviceIndex }) => {
                     </p>
 
                     <p className="mt-4">
-                        Jelentkezés vagy érdeklődés: e-mailben vagy telefonon a <strong>+36304199942</strong> számon.
-                        Válaszidő: maximum 2 munkanap.
+                        Jelentkezni és érdeklődni e-mailben vagy telefonon, a <strong>+36 30 419 9942</strong> számon lehet.
+                        Válaszidő: legfeljebb 2 munkanap.
                     </p>
                 </div>
 

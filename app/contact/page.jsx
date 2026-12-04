@@ -44,18 +44,18 @@ const Contact = () => {
         // Disable  button
         const sendButton = event.target.querySelector('button[type="submit"]');
         sendButton.disabled = true;
-        sendButton.textContent = "Folyamatban..";
+        sendButton.textContent = "Küldés folyamatban…";
 
         try {
             const response = await axios.post('/api/send-email', data);
             alert(response.data); //success
         } catch (error) {
             console.error("Error details:", error);
-            alert('Error sending email: ' + error.message); // Show error message
+            alert('Az üzenet elküldése nem sikerült: ' + error.message); // Show error message
         } finally {
             // Re-enable the button
             sendButton.disabled = false;
-            sendButton.textContent = "Küldés!";
+            sendButton.textContent = "Küldés";
         }
     };
 
@@ -66,8 +66,8 @@ const Contact = () => {
                     {/* form */}
                     <div className="xl:w-[54%] order-2 xl:order-none">
                         <form className="flex flex-col gap-6 p-10 bg-[#27272c] rounded-xl" onSubmit={handleSubmit}>
-                            <h3 className="text-4xl text-accent">Dolgozzunk együtt!</h3>
-                            <p className="text-white/60">Az oldalon levő kapcsolat mező kitöltésével és elküldésével tud elérni. Megpróbálok minden megkeresésre mihamarabb válaszolni. Megjegyzés: az e-mail elküldése 1-2 percet vehet igénybe!</p>
+                            <h3 className="text-4xl text-accent">Kapcsolatfelvétel</h3>
+                            <p className="text-white/60">Oktatással, kutatással vagy szakmai együttműködéssel kapcsolatos megkereséseit az alábbi űrlapon küldheti el. Minden üzenetre igyekszem a lehető leghamarabb válaszolni. Kérem, vegye figyelembe, hogy az üzenet továbbítása 1–2 percet is igénybe vehet.</p>
                             {/* input */}
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                 <Input type="text" name="firstname" placeholder="Keresztnév" required />
@@ -78,23 +78,23 @@ const Contact = () => {
                             {/* select */}
                             <Select name="service" required>
                                 <SelectTrigger className="w-full">
-                                    <SelectValue placeholder="Válassz egy szolgáltatást!" />
+                                    <SelectValue placeholder="Kérem, válassza ki a megkeresés tárgyát" />
                                 </SelectTrigger>
                                 <SelectContent>
                                     <SelectGroup>
-                                        <SelectLabel>Válasszon egy szolgáltatást!</SelectLabel>
+                                        <SelectLabel>A megkeresés tárgya</SelectLabel>
                                         <SelectItem value="web">Webfejlesztés</SelectItem>
                                         <SelectItem value="kor">Matematika korrepetáció</SelectItem>
                                         <SelectItem value="mod">3D modellezés</SelectItem>
                                         <SelectItem value="edz">Személyi edzés</SelectItem>
-                                        <SelectItem value="sze">Egyetemi ügyintézés</SelectItem>
+                                        <SelectItem value="sze">Egyetemi, oktatási ügyek</SelectItem>
                                     </SelectGroup>
                                 </SelectContent>
                             </Select>
                             {/* textarea */}
-                            <Textarea className="h-[200px]" name="message" placeholder="Ide írja az üzenetet.." required />
+                            <Textarea className="h-[200px]" name="message" placeholder="Üzenet szövege" required />
                             {/* btn */}
-                            <Button type="submit" size="md" className="max-w-40">Küldés!</Button>
+                            <Button type="submit" size="md" className="max-w-40">Küldés</Button>
                         </form>
                     </div>
                     {/* info */}

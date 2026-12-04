@@ -10,9 +10,8 @@ const links = [
     { name: 'főoldal', path: "/" },
     { name: 'Díjszabás', path: "/prices" },
     { name: 'önéletrajz', path: "/resume" },
-    { name: 'munkáim', path: "/work" },
+    { name: 'oktatás', path: "/oktatas" },
     { name: 'kapcsolat', path: "/contact" },
-    { name: "órarend", path: "/schedule" }
 ]
 
 const MobileNav = () => {
@@ -38,7 +37,7 @@ const MobileNav = () => {
                         <Link 
                             href={link.path} 
                             key={index} 
-                            className={`${link.path === pathname ? "text-accent border-b-2 border-accent" : ""} text-xl capitalize hover:text-accent transition-all`}
+                            className={`${(link.path === pathname || (link.path !== "/" && pathname.startsWith(link.path + "/"))) ? "text-accent border-b-2 border-accent" : ""} text-xl capitalize hover:text-accent transition-all`}
                             onClick={() => setIsOpen(false)}
                         >
                             {link.name}

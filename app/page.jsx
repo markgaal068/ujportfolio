@@ -15,19 +15,19 @@ const Home = () => {
   return (
     <>
       <Head>
-        <title>Matematika Magántanár & Webfejlesztő Győr - Gaál Márk</title>
+        <title>Gaál Márk – Tanszéki mérnök, Széchenyi István Egyetem</title>
         <meta
           name="description"
-          content="Gaál Márk – tapasztalt matematika magántanár és profi webfejlesztő Győrben. Egyéni és csoportos oktatás, valamint egyedi weboldalak készítése WordPress és Next.js segítségével, SEO-optimalizált és reszponzív megoldásokkal."
+          content="Gaál Márk tanszéki mérnök a Széchenyi István Egyetem Informatika Tanszékén, doktorandusz az MMTDI-n. Oktatási területei: számítógépes rendszerek, programozás, üzleti informatika."
         />
         <meta
           name="keywords"
-          content="matematika magántanár Győr, webfejlesztő Győr, korrepetálás Győr, online oktatás, WordPress fejlesztés, Next.js weboldal, reszponzív webdesign, SEO webfejlesztés"
+          content="Gaál Márk, Széchenyi István Egyetem, Informatika Tanszék, tanszéki mérnök, doktorandusz, MMTDI, egyetemi oktatás, Python programozás, számítógép architektúrák, üzleti intelligencia, webfejlesztés Győr"
         />
-        <meta property="og:title" content="Matematika Magántanár & Webfejlesztő Győr - Gaál Márk" />
+        <meta property="og:title" content="Gaál Márk – Tanszéki mérnök, Széchenyi István Egyetem" />
         <meta
           property="og:description"
-          content="Tapasztalt matematika magántanár és webfejlesztő Győrben. Egyéni és csoportos oktatás, valamint profi weboldalak készítése WordPress és Next.js segítségével, SEO-optimalizált és reszponzív megoldásokkal."
+          content="Tanszéki mérnök a Széchenyi István Egyetem Informatika Tanszékén, doktorandusz az MMTDI-n. Egyetemi oktatás, kutatás és webfejlesztés."
         />
         <meta property="og:image" content="/your-image-url.jpg" />
         <meta property="og:type" content="website" />
@@ -39,14 +39,15 @@ const Home = () => {
               "@context": "https://schema.org",
               "@type": "Person",
               "name": "Gaál Márk",
-              "jobTitle": "Matematika Magántanár & Webfejlesztő",
+              "jobTitle": "Tanszéki mérnök",
+              "affiliation": { "@type": "CollegeOrUniversity", "name": "Széchenyi István Egyetem" },
               "url": "https://www.gaalmark.hu",
               "sameAs": [
                 "https://www.linkedin.com/in/gaalmark",
                 "https://github.com/markgaal068"
               ],
               "image": "https://www.gaalmark.hu/assets/images/photo.jpg",
-              "description": "Gaál Márk – tapasztalt matematika magántanár és webfejlesztő Győrben. Egyéni és csoportos oktatás, valamint egyedi weboldalak készítése WordPress és Next.js segítségével, SEO-optimalizált és reszponzív megoldásokkal."
+              "description": "Gaál Márk tanszéki mérnök a Széchenyi István Egyetem Informatika Tanszékén, doktorandusz az MMTDI-n."
             })
           }}
         />
@@ -54,11 +55,10 @@ const Home = () => {
 
       {/* Láthatatlan SEO-tartalom */}
       <div className="sr-only">
-        <h2>Matematika magántanár Győr – Gaál Márk</h2>
-        <h2>Webfejlesztő Győr – Gaál Márk</h2>
+        <h2>Gaál Márk – Tanszéki mérnök, Széchenyi István Egyetem</h2>
         <p>
-          Gaál Márk – tapasztalt matematika magántanár és webfejlesztő Győrben. 
-          Egyéni és csoportos oktatás, valamint profi weboldalak készítése SEO-optimalizált és reszponzív megoldásokkal.
+          Gaál Márk tanszéki mérnök a Széchenyi István Egyetem Informatika Tanszékén, doktorandusz az MMTDI-n.
+          Oktatási területei a számítógépes rendszerek, a programozás és az üzleti informatika.
         </p>
       </div>
 
@@ -71,17 +71,17 @@ const Home = () => {
                 Gaál <span className="text-accent">Márk</span>
               </h1>
               <h2 className="text-xl font-semibold mb-4">
-                Matematika magántanár & Webfejlesztő
+                Tanszéki mérnök · Doktorandusz
               </h2>
-              <p className="max-w-[500px] mb-6 text-white/80 text-justify">
-                Egyéni matematikakorrepetálás Győrben és online, kezdőknek és haladóknak. Professzionális webfejlesztés WordPress és Next.js segítségével, SEO-optimalizált és reszponzív weboldalakkal.
+              <p className="max-w-[500px] mb-6 text-white/80 text-center xl:text-justify">
+                A Széchenyi István Egyetem Informatika Tanszékének munkatársaként számítógépes rendszereket, programozást és üzleti informatikát oktatok magyar és angol nyelven. Doktori tanulmányaimat az MMTDI-n folytatom, ezzel párhuzamosan a technológia és a jog kapcsolódási pontjaival is foglalkozom.
               </p>
 
               {/* Gombok és social ikonok */}
               <div className="flex flex-col xl:flex-row items-center gap-6">
                 <Link href="/CVPage">
                   <Button variant="outline" size="lg" className="uppercase flex items-center gap-2">
-                    <span>CV Letöltése</span>
+                    <span>Önéletrajz letöltése</span>
                     <FiDownload className="text-xl" />
                   </Button>
                 </Link>
@@ -96,7 +96,7 @@ const Home = () => {
 
             {/* Kép */}
             <div className="order-1 xl:order-none mb-8 xl:mb-0">
-              <Photo alt="Gaál Márk – Matematika magántanár és Webfejlesztő Győr" />
+              <Photo alt="Gaál Márk – Tanszéki mérnök, Széchenyi István Egyetem" />
             </div>
           </div>
         </div>

@@ -9,8 +9,10 @@ const Photo = () => {
 
 
             {/* PROFILFOTÓ */}
-            <motion.div initial={{opacity: 0}} animate={{opacity: 1, transition: { delay: 2.4, duration: 0.4, ease: "easeInOut"}}} className="w-[298px] h-[298px] xl:w-[498px] xl:h-[498px] mix-blend-lighten absolute">
-                <Image src="/assets/profil.png" priority={100} fill alt="" className="objext-contain" />
+            <motion.div initial={{opacity: 0}} animate={{opacity: 1, transition: { delay: 2.4, duration: 0.4, ease: "easeInOut"}}} className="w-[300px] h-[300px] xl:w-[506px] xl:h-[506px] absolute flex items-center justify-center">
+                <div className="relative w-[268px] h-[268px] xl:w-[460px] xl:h-[460px] rounded-full overflow-hidden">
+                    <Image src="/assets/profil-sze.webp" priority fill sizes="(min-width: 1200px) 460px, 268px" alt="Gaál Márk" className="object-cover" />
+                </div>
             </motion.div>
 
 

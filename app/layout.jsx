@@ -24,7 +24,7 @@ const geistMono = localFont({
 
 export const metadata = {
   title: "Gaál Márk",
-  description: "Freelancer, Matematika tanár.",
+  description: "Gaál Márk – tanszéki mérnök a Széchenyi István Egyetem Informatika Tanszékén, doktorandusz.",
 };
 
 export default function RootLayout({ children }) {

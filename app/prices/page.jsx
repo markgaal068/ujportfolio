@@ -9,23 +9,23 @@ const services = [
     {
         num: "01",
         title: "Webfejlesztés",
-        description: "Webfejlesztés áraival kapcsolatos részletek.",
+        description: "Weboldalak, webes alkalmazások fejlesztése és karbantartása.",
     },
     {
         num: "02",
         title: "Korrepetálás",
         /* description: "Korrepetálás áraival kapcsolatos részletek.", */
-        description: "Jelenleg nem elérhető.",
+        description: "Jelenleg szünetel.",
     },
     {
         num: "03",
         title: "Modellezés (CAD)",
-        description: "3D modellezés áraival kapcsolatos részletek.",
+        description: "Műszaki rajzok, 3D modellezés és CNC programozás.",
     },
     {
         num: "04",
         title: "Személyi Edzés",
-        description: "Kondíció, koordináció fejlesztése.",
+        description: "Erőnléti, állóképességi és koordinációs fejlesztés.",
     },
 ];
 
